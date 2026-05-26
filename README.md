@@ -1,4 +1,4 @@
-## matematicas.github.io
+## matematicas
 ### Descripción
 
 Este proyecto consiste en una página principal que integra tres secciones diferentes relacionadas con secuencias y cálculos matemáticos:
